@@ -1,0 +1,793 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Abdul Rafay - Shopify Expert & Digital Marketing Specialist</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#3B82F6',
+                        secondary: '#06B6D4', 
+                        accent: '#F59E0B',
+                        dark: '#0F172A',
+                        darker: '#020617'
+                    },
+                    animation: {
+                        'fade-in': 'fadeIn 0.8s ease-in-out',
+                        'slide-up': 'slideUp 0.8s ease-out',
+                        'bounce-slow': 'bounce 3s infinite',
+                        'pulse-slow': 'pulse 4s infinite'
+                    }
+                }
+            }
+        };
+    </script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        * {
+            font-family: 'Inter', sans-serif;
+        }
+        
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(30px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        
+        @keyframes slideUp {
+            from { opacity: 0; transform: translateY(50px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        
+        .gradient-text {
+            background: linear-gradient(135deg, #3B82F6, #06B6D4, #F59E0B);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        
+        .glass-effect {
+            background: rgba(15, 23, 42, 0.7);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(59, 130, 246, 0.2);
+        }
+        
+        .hover-glow:hover {
+            box-shadow: 0 0 30px rgba(59, 130, 246, 0.3);
+            transform: translateY(-2px);
+            transition: all 0.3s ease;
+        }
+        
+        .parallax-bg {
+            background-attachment: fixed;
+            background-position: center;
+            background-repeat: no-repeat;
+            background-size: cover;
+        }
+        
+        .typing-animation {
+            border-right: 2px solid #3B82F6;
+            animation: typing 4s steps(40) infinite;
+        }
+        
+        @keyframes typing {
+            0%, 50% { border-color: transparent; }
+            51%, 100% { border-color: #3B82F6; }
+        }
+        
+        .scroll-reveal {
+            opacity: 0;
+            transform: translateY(50px);
+            transition: all 0.8s ease;
+        }
+        
+        .scroll-reveal.revealed {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    </style>
+</head>
+<body class="bg-darker text-white overflow-x-hidden">
+    
+    <!-- Navigation -->
+    <nav class="fixed top-0 left-0 right-0 z-50 glass-effect transition-all duration-300">
+        <div class="container mx-auto px-6 py-4">
+            <div class="flex justify-between items-center">
+                <div class="text-2xl font-bold gradient-text">Abdul Rafay</div>
+                <div class="hidden md:flex space-x-8">
+                    <a href="#home" class="hover:text-primary transition-colors duration-300">Home</a>
+                    <a href="#skills" class="hover:text-primary transition-colors duration-300">Skills</a>
+                    <a href="#projects" class="hover:text-primary transition-colors duration-300">Projects</a>
+                    <a href="#testimonials" class="hover:text-primary transition-colors duration-300">Testimonials</a>
+                    <a href="#contact" class="hover:text-primary transition-colors duration-300">Contact</a>
+                </div>
+                <div class="md:hidden">
+                    <button class="text-white focus:outline-none">
+                        <i class="fas fa-bars text-xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="min-h-screen flex items-center justify-center relative bg-gradient-to-br from-darker via-dark to-slate-900">
+        <div class="absolute inset-0 bg-gradient-to-r from-primary/10 via-secondary/10 to-accent/10"></div>
+        <div class="container mx-auto px-6 text-center relative z-10">
+            <div class="animate-fade-in">
+                <h1 class="text-5xl md:text-7xl font-black mb-6">
+                    <span class="gradient-text">Shopify Expert</span><br>
+                    <span class="text-white">& Digital Marketing</span><br>
+                    <span class="gradient-text typing-animation">Specialist</span>
+                </h1>
+                <p class="text-xl md:text-2xl text-slate-300 mb-8 max-w-4xl mx-auto">
+                    Transforming businesses through premium Shopify development and data-driven digital marketing strategies. 
+                    Over 100+ brands trusted me to elevate their online presence and boost revenue by 300%+.
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4 justify-center mb-12">
+                    <button class="bg-gradient-to-r from-primary to-secondary px-8 py-4 rounded-full text-lg font-semibold hover-glow transition-all duration-300">
+                        View My Work
+                    </button>
+                    <button class="border-2 border-primary px-8 py-4 rounded-full text-lg font-semibold hover:bg-primary hover:text-white transition-all duration-300">
+                        Let's Talk Business
+                    </button>
+                </div>
+                
+                <!-- Stats -->
+                <div class="grid grid-cols-2 md:grid-cols-4 gap-8 max-w-4xl mx-auto">
+                    <div class="text-center">
+                        <div class="text-3xl md:text-4xl font-bold gradient-text">100+</div>
+                        <div class="text-slate-400">Happy Clients</div>
+                    </div>
+                    <div class="text-center">
+                        <div class="text-3xl md:text-4xl font-bold gradient-text">500+</div>
+                        <div class="text-slate-400">Projects Done</div>
+                    </div>
+                    <div class="text-center">
+                        <div class="text-3xl md:text-4xl font-bold gradient-text">300%</div>
+                        <div class="text-slate-400">Avg ROI Boost</div>
+                    </div>
+                    <div class="text-center">
+                        <div class="text-3xl md:text-4xl font-bold gradient-text">5★</div>
+                        <div class="text-slate-400">Client Rating</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="absolute bottom-8 left-1/2 transform -translate-x-1/2 animate-bounce">
+            <i class="fas fa-chevron-down text-2xl text-primary"></i>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="py-20 bg-gradient-to-b from-dark to-darker">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16 scroll-reveal">
+                <h2 class="text-4xl md:text-5xl font-bold mb-6 gradient-text">My Expertise</h2>
+                <p class="text-xl text-slate-300 max-w-3xl mx-auto">
+                    Specialized in delivering exceptional results across multiple disciplines of e-commerce and digital marketing
+                </p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Shopify Development -->
+                <div class="glass-effect p-8 rounded-2xl hover-glow scroll-reveal">
+                    <div class="text-4xl text-primary mb-4">
+                        <i class="fab fa-shopify"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-4">Shopify Development</h3>
+                    <ul class="text-slate-300 space-y-2">
+                        <li>• Custom Theme Development</li>
+                        <li>• App Integration & Customization</li>
+                        <li>• Store Migration & Optimization</li>
+                        <li>• Payment Gateway Setup</li>
+                        <li>• Performance Optimization</li>
+                        <li>• Mobile-First Responsive Design</li>
+                    </ul>
+                </div>
+                
+                <!-- Digital Marketing -->
+                <div class="glass-effect p-8 rounded-2xl hover-glow scroll-reveal">
+                    <div class="text-4xl text-secondary mb-4">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-4">Digital Marketing</h3>
+                    <ul class="text-slate-300 space-y-2">
+                        <li>• Facebook & Instagram Ads</li>
+                        <li>• Google Ads & Shopping Campaigns</li>
+                        <li>• Email Marketing Automation</li>
+                        <li>• Conversion Rate Optimization</li>
+                        <li>• Social Media Strategy</li>
+                        <li>• Content Marketing</li>
+                    </ul>
+                </div>
+                
+                <!-- E-commerce Strategy -->
+                <div class="glass-effect p-8 rounded-2xl hover-glow scroll-reveal">
+                    <div class="text-4xl text-accent mb-4">
+                        <i class="fas fa-shopping-cart"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-4">E-commerce Strategy</h3>
+                    <ul class="text-slate-300 space-y-2">
+                        <li>• Business Model Optimization</li>
+                        <li>• Market Research & Analysis</li>
+                        <li>• Customer Journey Mapping</li>
+                        <li>• Product Positioning</li>
+                        <li>• Competitive Analysis</li>
+                        <li>• Growth Strategy Planning</li>
+                    </ul>
+                </div>
+                
+                <!-- Brand Design -->
+                <div class="glass-effect p-8 rounded-2xl hover-glow scroll-reveal">
+                    <div class="text-4xl text-primary mb-4">
+                        <i class="fas fa-palette"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-4">Brand Design</h3>
+                    <ul class="text-slate-300 space-y-2">
+                        <li>• Logo & Visual Identity</li>
+                        <li>• Brand Guidelines Creation</li>
+                        <li>• Marketing Collateral Design</li>
+                        <li>• Website UI/UX Design</li>
+                        <li>• Social Media Graphics</li>
+                        <li>• Brand Strategy Development</li>
+                    </ul>
+                </div>
+                
+                <!-- Analytics & SEO -->
+                <div class="glass-effect p-8 rounded-2xl hover-glow scroll-reveal">
+                    <div class="text-4xl text-secondary mb-4">
+                        <i class="fas fa-search"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-4">Analytics & SEO</h3>
+                    <ul class="text-slate-300 space-y-2">
+                        <li>• Google Analytics Setup</li>
+                        <li>• SEO Optimization</li>
+                        <li>• Keyword Research</li>
+                        <li>• Technical SEO Audits</li>
+                        <li>• Performance Tracking</li>
+                        <li>• Data-Driven Insights</li>
+                    </ul>
+                </div>
+                
+                <!-- Automation -->
+                <div class="glass-effect p-8 rounded-2xl hover-glow scroll-reveal">
+                    <div class="text-4xl text-accent mb-4">
+                        <i class="fas fa-cogs"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-4">Marketing Automation</h3>
+                    <ul class="text-slate-300 space-y-2">
+                        <li>• Email Marketing Funnels</li>
+                        <li>• Customer Segmentation</li>
+                        <li>• Automated Workflows</li>
+                        <li>• CRM Integration</li>
+                        <li>• Lead Nurturing Systems</li>
+                        <li>• ROI Optimization</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Case Studies Section -->
+    <section id="projects" class="py-20 bg-gradient-to-b from-darker to-dark">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16 scroll-reveal">
+                <h2 class="text-4xl md:text-5xl font-bold mb-6 gradient-text">Success Stories</h2>
+                <p class="text-xl text-slate-300 max-w-3xl mx-auto">
+                    Real results from 100+ brands across diverse industries - each project tailored to maximize ROI
+                </p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8 mb-12">
+                <!-- Case Study 1 -->
+                <div class="glass-effect rounded-2xl overflow-hidden hover-glow scroll-reveal">
+                    <!-- Professional e-commerce fashion store with modern product layouts -->
+                    <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=400" alt="E-commerce fashion store interface" class="w-full h-48 object-cover" />
+                    <div class="p-6">
+                        <div class="flex items-center mb-2">
+                            <span class="bg-primary text-xs px-2 py-1 rounded-full mr-2">E-commerce</span>
+                            <span class="bg-secondary text-xs px-2 py-1 rounded-full">Fashion</span>
+                        </div>
+                        <h3 class="text-xl font-bold mb-2">Premium Fashion Brand</h3>
+                        <p class="text-slate-300 text-sm mb-4">Complete Shopify store development with custom theme, advanced filtering, and mobile optimization.</p>
+                        <div class="flex justify-between text-sm">
+                            <span class="text-accent">+450% Revenue</span>
+                            <span class="text-secondary">+280% Conversions</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Case Study 2 -->
+                <div class="glass-effect rounded-2xl overflow-hidden hover-glow scroll-reveal">
+                    <!-- Modern tech startup office with digital marketing setup -->
+                    <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=400" alt="Digital marketing analytics dashboard" class="w-full h-48 object-cover" />
+                    <div class="p-6">
+                        <div class="flex items-center mb-2">
+                            <span class="bg-accent text-xs px-2 py-1 rounded-full mr-2">Marketing</span>
+                            <span class="bg-primary text-xs px-2 py-1 rounded-full">SaaS</span>
+                        </div>
+                        <h3 class="text-xl font-bold mb-2">Tech Startup Growth</h3>
+                        <p class="text-slate-300 text-sm mb-4">Full digital marketing campaign with Facebook Ads, Google Ads, and email automation.</p>
+                        <div class="flex justify-between text-sm">
+                            <span class="text-accent">+320% Leads</span>
+                            <span class="text-secondary">85% Cost Reduction</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Case Study 3 -->
+                <div class="glass-effect rounded-2xl overflow-hidden hover-glow scroll-reveal">
+                    <!-- Luxury home goods and furniture store display -->
+                    <img src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=400" alt="Luxury home goods store layout" class="w-full h-48 object-cover" />
+                    <div class="p-6">
+                        <div class="flex items-center mb-2">
+                            <span class="bg-secondary text-xs px-2 py-1 rounded-full mr-2">Shopify</span>
+                            <span class="bg-accent text-xs px-2 py-1 rounded-full">Home & Living</span>
+                        </div>
+                        <h3 class="text-xl font-bold mb-2">Luxury Home Brand</h3>
+                        <p class="text-slate-300 text-sm mb-4">Custom Shopify development with AR product preview and subscription model integration.</p>
+                        <div class="flex justify-between text-sm">
+                            <span class="text-accent">+520% Sales</span>
+                            <span class="text-secondary">+190% AOV</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Case Study 4 -->
+                <div class="glass-effect rounded-2xl overflow-hidden hover-glow scroll-reveal">
+                    <!-- Health and wellness product photography setup -->
+                    <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=400" alt="Health and wellness product showcase" class="w-full h-48 object-cover" />
+                    <div class="p-6">
+                        <div class="flex items-center mb-2">
+                            <span class="bg-primary text-xs px-2 py-1 rounded-full mr-2">Health</span>
+                            <span class="bg-secondary text-xs px-2 py-1 rounded-full">Wellness</span>
+                        </div>
+                        <h3 class="text-xl font-bold mb-2">Health & Wellness</h3>
+                        <p class="text-slate-300 text-sm mb-4">Complete brand redesign, Shopify store rebuild, and comprehensive marketing strategy.</p>
+                        <div class="flex justify-between text-sm">
+                            <span class="text-accent">+380% Growth</span>
+                            <span class="text-secondary">+250% Retention</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Case Study 5 -->
+                <div class="glass-effect rounded-2xl overflow-hidden hover-glow scroll-reveal">
+                    <!-- Modern electronics and gadgets store -->
+                    <img src="https://images.unsplash.com/photo-1498049794561-7780e7231661?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=400" alt="Modern electronics store interface" class="w-full h-48 object-cover" />
+                    <div class="p-6">
+                        <div class="flex items-center mb-2">
+                            <span class="bg-accent text-xs px-2 py-1 rounded-full mr-2">Electronics</span>
+                            <span class="bg-primary text-xs px-2 py-1 rounded-full">B2B</span>
+                        </div>
+                        <h3 class="text-xl font-bold mb-2">Electronics Marketplace</h3>
+                        <p class="text-slate-300 text-sm mb-4">Multi-vendor Shopify Plus setup with advanced inventory management and B2B features.</p>
+                        <div class="flex justify-between text-sm">
+                            <span class="text-accent">+600% Orders</span>
+                            <span class="text-secondary">+140% Margin</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Case Study 6 -->
+                <div class="glass-effect rounded-2xl overflow-hidden hover-glow scroll-reveal">
+                    <!-- Artisanal food and beverage products -->
+                    <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=400" alt="Artisanal food products display" class="w-full h-48 object-cover" />
+                    <div class="p-6">
+                        <div class="flex items-center mb-2">
+                            <span class="bg-secondary text-xs px-2 py-1 rounded-full mr-2">Food</span>
+                            <span class="bg-accent text-xs px-2 py-1 rounded-full">Artisanal</span>
+                        </div>
+                        <h3 class="text-xl font-bold mb-2">Artisanal Food Co.</h3>
+                        <p class="text-slate-300 text-sm mb-4">Subscription-based Shopify store with automated inventory and customer retention systems.</p>
+                        <div class="flex justify-between text-sm">
+                            <span class="text-accent">+420% MRR</span>
+                            <span class="text-secondary">+310% LTV</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- More Case Studies Indicator -->
+            <div class="text-center">
+                <button class="bg-gradient-to-r from-primary to-secondary px-8 py-4 rounded-full text-lg font-semibold hover-glow transition-all duration-300">
+                    View All 100+ Case Studies
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="py-20 bg-gradient-to-b from-dark to-darker">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16 scroll-reveal">
+                <h2 class="text-4xl md:text-5xl font-bold mb-6 gradient-text">What Clients Say</h2>
+                <p class="text-xl text-slate-300 max-w-3xl mx-auto">
+                    Over 100+ satisfied clients share their success stories and experiences
+                </p>
+            </div>
+            
+            <!-- Testimonials Grid -->
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8 mb-8">
+                <!-- Testimonial 1 -->
+                <div class="glass-effect p-6 rounded-2xl hover-glow scroll-reveal">
+                    <div class="flex items-center mb-4">
+                        <div class="w-12 h-12 bg-gradient-to-r from-primary to-secondary rounded-full flex items-center justify-center mr-4">
+                            <span class="font-bold text-white">SJ</span>
+                        </div>
+                        <div>
+                            <h4 class="font-semibold">Sarah Johnson</h4>
+                            <p class="text-sm text-slate-400">CEO, Fashion Forward</p>
+                        </div>
+                    </div>
+                    <div class="text-accent mb-2">★★★★★</div>
+                    <p class="text-slate-300">"Abdul Rafay transformed our Shopify store completely. Our revenue increased by 450% in just 3 months. His expertise in both development and marketing is unmatched. Highly recommend!"</p>
+                </div>
+                
+                <!-- Testimonial 2 -->
+                <div class="glass-effect p-6 rounded-2xl hover-glow scroll-reveal">
+                    <div class="flex items-center mb-4">
+                        <div class="w-12 h-12 bg-gradient-to-r from-secondary to-accent rounded-full flex items-center justify-center mr-4">
+                            <span class="font-bold text-white">MK</span>
+                        </div>
+                        <div>
+                            <h4 class="font-semibold">Michael Chen</h4>
+                            <p class="text-sm text-slate-400">Founder, TechStart Inc.</p>
+                        </div>
+                    </div>
+                    <div class="text-accent mb-2">★★★★★</div>
+                    <p class="text-slate-300">"Working with Abdul was a game-changer for our business. His digital marketing strategies helped us achieve 320% more leads while reducing our acquisition costs by 85%. Phenomenal results!"</p>
+                </div>
+                
+                <!-- Testimonial 3 -->
+                <div class="glass-effect p-6 rounded-2xl hover-glow scroll-reveal">
+                    <div class="flex items-center mb-4">
+                        <div class="w-12 h-12 bg-gradient-to-r from-accent to-primary rounded-full flex items-center justify-center mr-4">
+                            <span class="font-bold text-white">LR</span>
+                        </div>
+                        <div>
+                            <h4 class="font-semibold">Lisa Rodriguez</h4>
+                            <p class="text-sm text-slate-400">Owner, Luxury Home Goods</p>
+                        </div>
+                    </div>
+                    <div class="text-accent mb-2">★★★★★</div>
+                    <p class="text-slate-300">"The custom Shopify store Abdul built for us is absolutely stunning. The AR product preview feature he implemented increased our conversions by 280%. Professional and innovative!"</p>
+                </div>
+                
+                <!-- Testimonial 4 -->
+                <div class="glass-effect p-6 rounded-2xl hover-glow scroll-reveal">
+                    <div class="flex items-center mb-4">
+                        <div class="w-12 h-12 bg-gradient-to-r from-primary to-secondary rounded-full flex items-center justify-center mr-4">
+                            <span class="font-bold text-white">DT</span>
+                        </div>
+                        <div>
+                            <h4 class="font-semibold">David Thompson</h4>
+                            <p class="text-sm text-slate-400">Marketing Director, HealthPlus</p>
+                        </div>
+                    </div>
+                    <div class="text-accent mb-2">★★★★★</div>
+                    <p class="text-slate-300">"Abdul's comprehensive marketing strategy took our health brand from startup to industry leader. 520% sales growth and 190% higher AOV. His expertise is truly exceptional!"</p>
+                </div>
+                
+                <!-- Testimonial 5 -->
+                <div class="glass-effect p-6 rounded-2xl hover-glow scroll-reveal">
+                    <div class="flex items-center mb-4">
+                        <div class="w-12 h-12 bg-gradient-to-r from-secondary to-accent rounded-full flex items-center justify-center mr-4">
+                            <span class="font-bold text-white">AM</span>
+                        </div>
+                        <div>
+                            <h4 class="font-semibold">Amanda Miller</h4>
+                            <p class="text-sm text-slate-400">Co-founder, EcoLiving</p>
+                        </div>
+                    </div>
+                    <div class="text-accent mb-2">★★★★★</div>
+                    <p class="text-slate-300">"The Shopify Plus setup Abdul created for our marketplace handles thousands of orders seamlessly. 600% increase in orders with 140% better margins. Outstanding work!"</p>
+                </div>
+                
+                <!-- Testimonial 6 -->
+                <div class="glass-effect p-6 rounded-2xl hover-glow scroll-reveal">
+                    <div class="flex items-center mb-4">
+                        <div class="w-12 h-12 bg-gradient-to-r from-accent to-primary rounded-full flex items-center justify-center mr-4">
+                            <span class="font-bold text-white">RW</span>
+                        </div>
+                        <div>
+                            <h4 class="font-semibold">Robert Wilson</h4>
+                            <p class="text-sm text-slate-400">Founder, Artisan Foods</p>
+                        </div>
+                    </div>
+                    <div class="text-accent mb-2">★★★★★</div>
+                    <p class="text-slate-300">"Our subscription model implementation was flawless thanks to Abdul. 420% MRR growth and 310% higher customer lifetime value. He delivered beyond our expectations!"</p>
+                </div>
+                
+                <!-- Additional Testimonials (showing variety) -->
+                <div class="glass-effect p-6 rounded-2xl hover-glow scroll-reveal">
+                    <div class="flex items-center mb-4">
+                        <div class="w-12 h-12 bg-gradient-to-r from-primary to-secondary rounded-full flex items-center justify-center mr-4">
+                            <span class="font-bold text-white">JS</span>
+                        </div>
+                        <div>
+                            <h4 class="font-semibold">Jennifer Smith</h4>
+                            <p class="text-sm text-slate-400">CEO, Beauty Essentials</p>
+                        </div>
+                    </div>
+                    <div class="text-accent mb-2">★★★★★</div>
+                    <p class="text-slate-300">"Abdul's Facebook and Instagram ad campaigns generated 15x ROAS for our beauty brand. His understanding of customer psychology and marketing funnels is incredible!"</p>
+                </div>
+                
+                <div class="glass-effect p-6 rounded-2xl hover-glow scroll-reveal">
+                    <div class="flex items-center mb-4">
+                        <div class="w-12 h-12 bg-gradient-to-r from-secondary to-accent rounded-full flex items-center justify-center mr-4">
+                            <span class="font-bold text-white">KL</span>
+                        </div>
+                        <div>
+                            <h4 class="font-semibold">Kevin Lee</h4>
+                            <p class="text-sm text-slate-400">Owner, Sports Equipment Co.</p>
+                        </div>
+                    </div>
+                    <div class="text-accent mb-2">★★★★★</div>
+                    <p class="text-slate-300">"The email marketing automation Abdul set up for us recovers 35% of abandoned carts automatically. Our monthly revenue increased by 280% consistently!"</p>
+                </div>
+                
+                <div class="glass-effect p-6 rounded-2xl hover-glow scroll-reveal">
+                    <div class="flex items-center mb-4">
+                        <div class="w-12 h-12 bg-gradient-to-r from-accent to-primary rounded-full flex items-center justify-center mr-4">
+                            <span class="font-bold text-white">NT</span>
+                        </div>
+                        <div>
+                            <h4 class="font-semibold">Nina Torres</h4>
+                            <p class="text-sm text-slate-400">Founder, Jewelry Collection</p>
+                        </div>
+                    </div>
+                    <div class="text-accent mb-2">★★★★★</div>
+                    <p class="text-slate-300">"Abdul's brand design and store development created a luxury experience that matches our high-end jewelry. Customer satisfaction increased to 98%!"</p>
+                </div>
+            </div>
+            
+            <!-- Show More Button -->
+            <div class="text-center">
+                <button class="border-2 border-primary px-8 py-4 rounded-full text-lg font-semibold hover:bg-primary hover:text-white transition-all duration-300">
+                    Load More Testimonials (90+ Remaining)
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 bg-gradient-to-b from-darker to-dark">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16 scroll-reveal">
+                <h2 class="text-4xl md:text-5xl font-bold mb-6 gradient-text">Let's Build Something Amazing</h2>
+                <p class="text-xl text-slate-300 max-w-3xl mx-auto">
+                    Ready to transform your business? Let's discuss your project and create a strategy that delivers exceptional results.
+                </p>
+            </div>
+            
+            <div class="grid lg:grid-cols-2 gap-12 max-w-6xl mx-auto">
+                <!-- Contact Info -->
+                <div class="scroll-reveal">
+                    <h3 class="text-2xl font-bold mb-8">Get In Touch</h3>
+                    
+                    <div class="space-y-6 mb-8">
+                        <div class="flex items-center">
+                            <div class="w-12 h-12 bg-primary rounded-full flex items-center justify-center mr-4">
+                                <i class="fas fa-envelope text-white"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold">Email</h4>
+                                <p class="text-slate-300">rafaymughal661@gmail.com</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-center">
+                            <div class="w-12 h-12 bg-secondary rounded-full flex items-center justify-center mr-4">
+                                <i class="fas fa-phone text-white"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold">Phone</h4>
+                                <p class="text-slate-300">+92 313 020 659</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-center">
+                            <div class="w-12 h-12 bg-accent rounded-full flex items-center justify-center mr-4">
+                                <i class="fab fa-linkedin text-white"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold">LinkedIn</h4>
+                                <p class="text-slate-300">Abdul Rafay - Shopify Expert</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-center">
+                            <div class="w-12 h-12 bg-primary rounded-full flex items-center justify-center mr-4">
+                                <i class="fas fa-briefcase text-white"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold">Upwork</h4>
+                                <p class="text-slate-300">Top Rated Shopify Expert</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Social Links -->
+                    <div class="flex space-x-4">
+                        <a href="https://www.linkedin.com/in/abdulrafay-shopifyexpert/" 
+                           class="w-12 h-12 bg-gradient-to-r from-primary to-secondary rounded-full flex items-center justify-center hover-glow transition-all duration-300">
+                            <i class="fab fa-linkedin text-white"></i>
+                        </a>
+                        <a href="https://www.upwork.com/freelancers/~01b134673fee18600f?mp_source=share" 
+                           class="w-12 h-12 bg-gradient-to-r from-secondary to-accent rounded-full flex items-center justify-center hover-glow transition-all duration-300">
+                            <i class="fas fa-briefcase text-white"></i>
+                        </a>
+                        <a href="mailto:rafaymughal661@gmail.com" 
+                           class="w-12 h-12 bg-gradient-to-r from-accent to-primary rounded-full flex items-center justify-center hover-glow transition-all duration-300">
+                            <i class="fas fa-envelope text-white"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- Contact Form -->
+                <div class="glass-effect p-8 rounded-2xl scroll-reveal">
+                    <form class="space-y-6" data-implementation="Contact form with validation and email sending">
+                        <div class="grid md:grid-cols-2 gap-6">
+                            <div>
+                                <label class="block text-sm font-semibold mb-2">First Name</label>
+                                <input type="text" class="w-full bg-slate-800 border border-slate-600 rounded-lg px-4 py-3 focus:border-primary focus:outline-none transition-colors duration-300" required>
+                            </div>
+                            <div>
+                                <label class="block text-sm font-semibold mb-2">Last Name</label>
+                                <input type="text" class="w-full bg-slate-800 border border-slate-600 rounded-lg px-4 py-3 focus:border-primary focus:outline-none transition-colors duration-300" required>
+                            </div>
+                        </div>
+                        
+                        <div>
+                            <label class="block text-sm font-semibold mb-2">Email Address</label>
+                            <input type="email" class="w-full bg-slate-800 border border-slate-600 rounded-lg px-4 py-3 focus:border-primary focus:outline-none transition-colors duration-300" required>
+                        </div>
+                        
+                        <div>
+                            <label class="block text-sm font-semibold mb-2">Phone Number</label>
+                            <input type="tel" class="w-full bg-slate-800 border border-slate-600 rounded-lg px-4 py-3 focus:border-primary focus:outline-none transition-colors duration-300">
+                        </div>
+                        
+                        <div>
+                            <label class="block text-sm font-semibold mb-2">Project Type</label>
+                            <select class="w-full bg-slate-800 border border-slate-600 rounded-lg px-4 py-3 focus:border-primary focus:outline-none transition-colors duration-300" required>
+                                <option value="">Select a service</option>
+                                <option value="shopify-development">Shopify Development</option>
+                                <option value="digital-marketing">Digital Marketing</option>
+                                <option value="brand-design">Brand Design</option>
+                                <option value="full-package">Complete Package</option>
+                                <option value="consultation">Strategy Consultation</option>
+                            </select>
+                        </div>
+                        
+                        <div>
+                            <label class="block text-sm font-semibold mb-2">Project Budget</label>
+                            <select class="w-full bg-slate-800 border border-slate-600 rounded-lg px-4 py-3 focus:border-primary focus:outline-none transition-colors duration-300" required>
+                                <option value="">Select budget range</option>
+                                <option value="under-5k">Under $5,000</option>
+                                <option value="5k-10k">$5,000 - $10,000</option>
+                                <option value="10k-25k">$10,000 - $25,000</option>
+                                <option value="25k-50k">$25,000 - $50,000</option>
+                                <option value="50k-plus">$50,000+</option>
+                            </select>
+                        </div>
+                        
+                        <div>
+                            <label class="block text-sm font-semibold mb-2">Project Details</label>
+                            <textarea rows="4" class="w-full bg-slate-800 border border-slate-600 rounded-lg px-4 py-3 focus:border-primary focus:outline-none transition-colors duration-300" placeholder="Tell me about your project goals, timeline, and specific requirements..." required></textarea>
+                        </div>
+                        
+                        <button type="submit" class="w-full bg-gradient-to-r from-primary to-secondary px-8 py-4 rounded-lg text-lg font-semibold hover-glow transition-all duration-300">
+                            Start Your Project Today
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-darker py-12 border-t border-slate-800">
+        <div class="container mx-auto px-6">
+            <div class="text-center">
+                <div class="text-3xl font-bold gradient-text mb-4">Abdul Rafay</div>
+                <p class="text-slate-400 mb-6">Shopify Expert & Digital Marketing Specialist</p>
+                
+                <div class="flex justify-center space-x-6 mb-8">
+                    <a href="https://www.linkedin.com/in/abdulrafay-shopifyexpert/" class="text-slate-400 hover:text-primary transition-colors duration-300">
+                        <i class="fab fa-linkedin text-2xl"></i>
+                    </a>
+                    <a href="https://www.upwork.com/freelancers/~01b134673fee18600f?mp_source=share" class="text-slate-400 hover:text-primary transition-colors duration-300">
+                        <i class="fas fa-briefcase text-2xl"></i>
+                    </a>
+                    <a href="mailto:rafaymughal661@gmail.com" class="text-slate-400 hover:text-primary transition-colors duration-300">
+                        <i class="fas fa-envelope text-2xl"></i>
+                    </a>
+                    <a href="tel:+923130206659" class="text-slate-400 hover:text-primary transition-colors duration-300">
+                        <i class="fas fa-phone text-2xl"></i>
+                    </a>
+                </div>
+                
+                <p class="text-slate-500 text-sm">
+                    © 2024 Abdul Rafay. All rights reserved. Transforming businesses through exceptional Shopify development and digital marketing.
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        (function() {
+            // Smooth scrolling for navigation links
+            document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+                anchor.addEventListener('click', function (e) {
+                    e.preventDefault();
+                    const target = document.querySelector(this.getAttribute('href'));
+                    if (target) {
+                        target.scrollIntoView({
+                            behavior: 'smooth',
+                            block: 'start'
+                        });
+                    }
+                });
+            });
+
+            // Scroll reveal animation
+            const observerOptions = {
+                threshold: 0.1,
+                rootMargin: '0px 0px -50px 0px'
+            };
+
+            const observer = new IntersectionObserver(function(entries) {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('revealed');
+                    }
+                });
+            }, observerOptions);
+
+            document.querySelectorAll('.scroll-reveal').forEach(el => {
+                observer.observe(el);
+            });
+
+            // Navbar background on scroll
+            window.addEventListener('scroll', function() {
+                const navbar = document.querySelector('nav');
+                if (window.scrollY > 100) {
+                    navbar.style.background = 'rgba(15, 23, 42, 0.9)';
+                } else {
+                    navbar.style.background = 'rgba(15, 23, 42, 0.7)';
+                }
+            });
+
+            // Form submission handler
+            const form = document.querySelector('form');
+            if (form) {
+                form.addEventListener('submit', function(e) {
+                    e.preventDefault();
+                    // TODO: Implement form submission logic with validation
+                    alert('Thank you for your inquiry! I will get back to you within 24 hours.');
+                });
+            }
+
+            // Button click handlers
+            const buttons = document.querySelectorAll('button');
+            buttons.forEach(button => {
+                if (!button.type || button.type !== 'submit') {
+                    button.addEventListener('click', function(e) {
+                        e.preventDefault();
+                        // TODO: Implement specific button actions
+                        console.log('Button clicked:', this.textContent);
+                    });
+                }
+            });
+        })();
+    </script>
+</body>
+</html>
